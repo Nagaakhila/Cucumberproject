@@ -1,0 +1,310 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "dashoard;verify-departure-and-arrival-feilds-in-dashboard-page",
+        "keyword": "Scenario",
+        "line": 5,
+        "name": "verify departure and arrival feilds in dashboard page",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 3084255899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "User is on dashboard page",
+            "match": {
+              "location": "features\\stepDefinitions\\DashboardSteps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3378065700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "User enters departure city and arrival city",
+            "match": {
+              "location": "features\\stepDefinitions\\DashboardSteps.ts:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2613417799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "User should be able to select the locations from the dropdown",
+            "match": {
+              "location": "features\\stepDefinitions\\DashboardSteps.ts:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 446899
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1607229799
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2162499
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "dashoard;verify-departure-date-selection-in-dashboard-page",
+        "keyword": "Scenario",
+        "line": 13,
+        "name": "verify departure date selection in dashboard page",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 4447613099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 15,
+            "name": "User is on dashboard page",
+            "match": {
+              "location": "features\\stepDefinitions\\DashboardSteps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3768110300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "User selects the departure date",
+            "match": {
+              "location": "features\\stepDefinitions\\DashboardSteps.ts:35"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 6502534899,
+              "error_message": "locator.click: Error: strict mode violation: getByText('9', { exact: true }) resolved to 3 elements:\n    1) <div class=\"day cursor-pointer rounded-full transition-all duration-150 font-semibold text-sm aspect-square flex-shrink-0 text-gray-900 hover:bg-blue-50  w-10 h-10 flex items-center justify-center mx-auto\">9</div> aka getByRole('table').getByText('9', { exact: true })\n    2) <div class=\"day cursor-pointer rounded-full transition-all duration-150 font-semibold text-sm aspect-square flex-shrink-0 text-gray-900 hover:bg-blue-50  w-10 h-10 flex items-center justify-center mx-auto\">9</div> aka getByText('9', { exact: true }).nth(1)\n    3) <div class=\"day cursor-pointer rounded-full transition-all duration-150 font-semibold text-sm aspect-square flex-shrink-0 text-gray-900 hover:bg-blue-50  w-10 h-10 flex items-center justify-center mx-auto\">9</div> aka getByText('9', { exact: true }).nth(2)\n\nCall log:\n\u001b[2m  - waiting for getByText('9', { exact: true })\u001b[22m\n\n    at DashboardPage.clickDeparturedateFlightBooking (C:\\Users\\clmadmin\\Documents\\BDDCucumberproject\\TCSBDDCucumberJune2026\\pages\\DashboardPage.ts:63:51)\n    at async World.<anonymous> (C:\\Users\\clmadmin\\Documents\\BDDCucumberproject\\TCSBDDCucumberJune2026\\features\\stepDefinitions\\DashboardSteps.ts:38:6)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 17,
+            "name": "selected date should be dispalyed",
+            "match": {
+              "location": "features\\stepDefinitions\\DashboardSteps.ts:42"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 691659700
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1552500
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "dashoard;verify-passenger-selection-in-dashboard-page",
+        "keyword": "Scenario",
+        "line": 19,
+        "name": "verify passenger selection in dashboard page",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2788711300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 21,
+            "name": "User is on dashboard page",
+            "match": {
+              "location": "features\\stepDefinitions\\DashboardSteps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3037191399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 22,
+            "name": "User selects the number of passengers",
+            "match": {
+              "location": "features\\stepDefinitions\\DashboardSteps.ts:47"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1936068100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 23,
+            "name": "Passenger count should be updated successfully",
+            "match": {
+              "location": "features\\stepDefinitions\\DashboardSteps.ts:54"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1145199
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1784521399
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1768800
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "dashoard;verify-search-button-functionality-in-dashboard-page",
+        "keyword": "Scenario",
+        "line": 25,
+        "name": "verify search button functionality in dashboard page",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 3954340600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 27,
+            "name": "User is on dashboard page",
+            "match": {
+              "location": "features\\stepDefinitions\\DashboardSteps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3005586600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 28,
+            "name": "User clicks on the search button",
+            "match": {
+              "location": "features\\stepDefinitions\\DashboardSteps.ts:59"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1187186000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 29,
+            "name": "User should be able to see the search results",
+            "match": {
+              "location": "features\\stepDefinitions\\DashboardSteps.ts:66"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 504300
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 473077900
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1555099
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "dashoard",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Dashoard",
+    "tags": [],
+    "uri": "features\\Dashboard.feature"
+  }
+]

@@ -1,38 +1,31 @@
 import {Given,When,Then} from '@cucumber/cucumber';
-import {LoginPage} from '../../pages/LoginPage'
+//import {RegisterPage} from '../../pages/RegisterPage'
 import {CustomWorld} from '../../support/world'
+import { LoginPage } from '../../pages/LoginPage';
+import {test, expect } from '@playwright/test';
+
  
  
 let login : LoginPage;
 
-Given('User opens the application', async function (this:CustomWorld) {
+Given('User opens the login application', async function (this:CustomWorld) {
 
     login = new LoginPage(this.page);
-    await login.openApp();       
+     await login.Launchapp();  
+     await login.understandandcontinue();   
+});
+      
+When('User enters valid login credentials', async function (this:CustomWorld){
+
+    console.log("entereed credentails")
+
+     await login.login();
 });
        
-
-       
-When('User enters credentails', async function (this:CustomWorld){
-
-     await login.login(); 
-});
-       
-
-       
-Then('User should login successfully',async function (this:CustomWorld) {
+Then('User should be logged in successfully ',async function (this:CustomWorld) {
   
-    console.log("Login successfully")      
+    console.log("Login successfully")     
 });
 
-When('User enters {string} and {string}', async  function (string, string2) {
 
-    await login.loginwithmultipleusers(string,string2);
-          
-});
-       
-Then('User should view the error message', function () {
 
-    console.log("error displayed");
-          
-});

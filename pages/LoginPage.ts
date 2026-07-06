@@ -1,4 +1,4 @@
-import { Page } from '@playwright/test';
+import { Page,expect } from '@playwright/test';
 
 export class LoginPage {
 
@@ -6,48 +6,32 @@ constructor(
 private page: Page
 ) {}
 
+Loginbutton= "//a[@class='inline-flex items-center gap-1.5 px-3 py-1.5 text-sm font-medium text-gray-700 rounded-full hover:bg-gray-100 transition-colors']"
+Email= '#email';
+password='#password';
+submitbutton="button[type='submit']";
 
-// locators 
-
-private txtUser = '#user-name';
-
-private txtPass = '#password';
-
-private btnLogin ='#login-button';
-
-async openApp() {
-
-await this.page.goto(
-
-'https://www.saucedemo.com/');
+async Launchapp()
+{
+    await this.page.goto('https://phptravels.net/flights');
 
 }
 
-async login() {
-
-console.log(
-'Entering credentials');
-
-// Example
-await this.page.fill('input[name="user-name"]','standard_user');
-await this.page.fill("//input[@id='password']",'secret_sauce');
-await this.page.click('input[name="login-button"]');
-
-
+async understandandcontinue()
+{
+    await this.page.getByText('I Understand & Continue', { exact: true }).click();
+    await this.page.waitForTimeout(2000);
+}
+async login()
+{
+    await this.page.click(this.Loginbutton);
+    await this. page.fill(this.Email,'Testercucu@yopmail.com');
+    await this.page.fill(this.password,'Tester@1234');
+    await this.page.click(this.submitbutton);
+    await expect(this.page).toHaveURL('/flights');
+}
 
 }
 
-async loginwithmultipleusers(username: string, password : string){
-
-    await this.page.fill(this.txtUser,username);
-
-    await this.page.fill(this.txtPass,password);
-
-    await this.page.click(this.btnLogin);
-
-}
-
-
-}
 
 

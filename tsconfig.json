@@ -14,5 +14,5 @@
 
   "include": [
     "**/*.ts"
-, "cucumber.js"  ]
+, "cucumber.js", "report.js"  ]
 }
